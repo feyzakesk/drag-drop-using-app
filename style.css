@@ -1,0 +1,68 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins',sans-serif;
+}
+body{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family:'Poppins', sans-serif;
+  gap: 30px;
+  background: pink;
+}
+.input-area{
+  display: flex;
+  gap: 20px;
+}
+input{
+  width: 450px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+button{
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 10px;
+  background: plum;
+  cursor: pointer;
+}
+
+.board{
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+  width: 100%;
+}
+
+
+.column{
+  width: 300px;
+  min-height: 500px;
+  background: #ded6d6;
+  border-radius: 10px;
+  padding: 15px;
+}
+.task{
+  background: white;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  cursor: grab;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.delete{
+  cursor: pointer;
+  color: red;
+  font-size: 16px;
+}
+.task:hover{
+  transform: scale(1.03);
+  transition: 0.2s;
+}
